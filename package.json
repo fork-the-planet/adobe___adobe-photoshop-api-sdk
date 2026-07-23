@@ -75,7 +75,7 @@
     "node": ">=14.0.0"
   },
   "dependencies": {
-    "@adobe/aio-lib-ims": "^6.5.0",
+    "@adobe/aio-lib-ims": "^8.1.2",
     "@adobe/aio-lib-photoshop-api": "^1.1.0",
     "@aws-sdk/client-cognito-identity": "^3.235.0",
     "@aws-sdk/client-s3": "^3.235.0",
@@ -85,11 +85,11 @@
   },
   "devDependencies": {
     "@babel/preset-env": "^7.21.5",
-    "@semantic-release/git": "^9.0.1",
+    "@semantic-release/git": "^11.0.0",
     "babel-loader": "^9.1.2",
     "conventional-changelog-eslint": "^3.0.9",
     "path-browserify": "^1.0.1",
-    "semantic-release": "^17.4.7",
+    "semantic-release": "^25.0.8",
     "webpack": "^5.82.1",
     "webpack-cli": "^5.1.1"
   }
